@@ -310,7 +310,7 @@ export default async function AboutPage() {
                   {s["about.commitment.content"]}
                 </p>
                 <p className={`mt-4 ${!s["about.commitment.image"] ? "text-center" : ""}`}>
-                  <Link href="/best-tanzania-tour-operator/" className="text-[var(--secondary)] font-semibold hover:underline">
+                  <Link href="/best-tour-operator-in-tanzania/" className="text-[var(--secondary)] font-semibold hover:underline">
                     See what makes us Tanzania&apos;s best tour operator &rarr;
                   </Link>
                 </p>

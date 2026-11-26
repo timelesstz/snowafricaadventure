@@ -560,7 +560,7 @@ export default function KilimanjaroDeathsPage() {
               Why Deaths Happen on Kilimanjaro
             </h2>
             <p className="text-[var(--text-muted)] max-w-2xl mx-auto">
-              The mountain itself is not the primary danger. Human decisions are — starting with <Link href="/kilimanjaro-climbing-companies/" className="text-[var(--primary)] hover:underline font-semibold">which climbing company you choose</Link>. Every factor listed below is within the climber&apos;s control before or during the expedition.
+              The mountain itself is not the primary danger. Human decisions are — starting with <Link href="/best-kilimanjaro-tour-operators/" className="text-[var(--primary)] hover:underline font-semibold">which climbing company you choose</Link>. Every factor listed below is within the climber&apos;s control before or during the expedition.
             </p>
           </div>
           <div className="max-w-4xl mx-auto space-y-4">

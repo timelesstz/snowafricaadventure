@@ -130,7 +130,7 @@ const realRisks = [
     severityColor: "bg-red-100 text-red-700",
     description:
       "This is the most preventable risk on Kilimanjaro, and it accounts for a disproportionate number of incidents. Budget operators — those advertising climbs at $1,200-1,500 — frequently cut corners that directly compromise safety: no emergency oxygen, no pulse oximetry, undertrained guides, insufficient food and water, and worn-out tents and sleeping bags. When something goes wrong at 5,000m, the quality of your operator becomes the difference between a managed descent and a tragedy. We have witnessed this firsthand when assisting climbers abandoned by budget crews at high camps.",
-    link: "/kilimanjaro-climbing-companies/",
+    link: "/best-kilimanjaro-tour-operators/",
     linkText: "How to choose a safe operator",
   },
 ];

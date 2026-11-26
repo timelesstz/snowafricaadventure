@@ -789,7 +789,7 @@ export default async function SafarisPage() {
                     Read the reviews
                   </a>{" "}
                   or see{" "}
-                  <Link href="/best-tanzania-tour-operator/" className={linkClass}>
+                  <Link href="/best-tour-operator-in-tanzania/" className={linkClass}>
                     how to choose an operator
                   </Link>
                   .

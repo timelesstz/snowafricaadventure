@@ -363,6 +363,21 @@ const faqs = [
     answer:
       "No. Independent, unguided climbing on Kilimanjaro is not permitted by KINAPA (Kilimanjaro National Park Authority). All climbers must be accompanied by a registered guide from a licensed tour operator. This regulation exists for safety — Kilimanjaro's extreme altitude and rapidly changing weather conditions make professional guiding essential. The only choice is which operator to climb with, not whether to use one.",
   },
+  {
+    question: "What is the difference between a tour operator and an outfitter?",
+    answer:
+      "On Kilimanjaro the two words are used almost interchangeably. \"Tour operator\" is the broader term for a licensed company that organises travel; \"outfitter\" means the company that actually equips and staffs your climb: guides, porters, cook, tents, permits and park fees. The distinction that matters is between a direct outfitter (the local company running the climb) and a reseller (an international agency that subcontracts the climb to a local outfitter and adds a markup).",
+  },
+  {
+    question: "How far in advance should I book my Kilimanjaro climb?",
+    answer:
+      "For peak season (January to March and June to October), book 3 to 6 months ahead to secure your preferred dates and route. For group departures, 2 to 3 months is usually enough. Private climbs can often be arranged with 4 to 6 weeks' notice, and last-minute bookings are sometimes possible in the shoulder season, with fewer route and date choices.",
+  },
+  {
+    question: "What happens if I need to evacuate from the mountain?",
+    answer:
+      "If you develop severe altitude sickness or an injury, your guide starts an immediate descent to a lower camp. From there a stretcher evacuation or helicopter rescue is arranged, depending on how serious it is and where you are. Helicopter evacuations cost $3,000 to $5,000, which most travel insurance policies cover, so take out comprehensive travel insurance before your climb.",
+  },
 ];
 
 const relatedGuides = [

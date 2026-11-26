@@ -51,7 +51,7 @@ const allGuides: GuideLink[] = [
   { href: "/best-time-to-climb-kilimanjaro/", icon: Calendar, title: "Best Time to Climb", subtitle: "Month-by-month guide" },
   { href: "/kilimanjaro-weather/", icon: Thermometer, title: "Weather Guide", subtitle: "Temperatures & rainfall" },
   { href: "/kilimanjaro-food-meals/", icon: Utensils, title: "Food & Meals", subtitle: "What you eat daily" },
-  { href: "/kilimanjaro-climbing-companies/", icon: Globe, title: "Climbing Companies", subtitle: "How to choose" },
+  { href: "/best-kilimanjaro-tour-operators/", icon: Globe, title: "Climbing Companies", subtitle: "How to choose" },
   { href: "/kilimanjaro-join-group-departures/", icon: Users, title: "Group Departures", subtitle: "Join a scheduled climb" },
   { href: "/mount-kilimanjaro-height/", icon: Mountain, title: "Kilimanjaro Height", subtitle: "Elevation & peaks" },
   { href: "/kilimanjaro-tipping-guide/", icon: HandCoins, title: "Tipping Guide", subtitle: "How much to tip" },

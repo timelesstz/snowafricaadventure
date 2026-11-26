@@ -127,7 +127,7 @@ export const FOOTER_NAV = {
       { label: "Wildlife Safaris", href: "/wildlife-safaris-tanzania/" },
       { label: "10-Day Tanzania Itinerary", href: "/tanzania-itinerary-10-days/" },
       { label: "Safaris from the UK", href: "/tanzania-safari-from-uk/" },
-      { label: "Best Tanzania Tour Operator", href: "/best-tanzania-tour-operator/" },
+      { label: "Best Tanzania Tour Operator", href: "/best-tour-operator-in-tanzania/" },
     ],
   },
   kilimanjaro: {
@@ -146,7 +146,6 @@ export const FOOTER_NAV = {
       { label: "Success Rates", href: "/kilimanjaro-success-rates/" },
       { label: "Mount Kilimanjaro", href: "/mount-kilimanjaro/" },
       { label: "Best Tour Operators", href: "/best-kilimanjaro-tour-operators/" },
-      { label: "Climbing Companies", href: "/kilimanjaro-climbing-companies/" },
     ],
   },
   company: {

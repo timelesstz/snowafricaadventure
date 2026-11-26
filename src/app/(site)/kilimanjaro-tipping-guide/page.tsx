@@ -204,7 +204,7 @@ const relatedGuides = [
     subtitle: "Full cost breakdown",
   },
   {
-    href: "/kilimanjaro-climbing-companies/",
+    href: "/best-kilimanjaro-tour-operators/",
     icon: Users,
     title: "Climbing Companies",
     subtitle: "How to choose",
@@ -457,7 +457,7 @@ export default function KilimanjaroTippingGuidePage() {
                 <div>
                   <h3 className="font-heading font-bold text-lg mb-2">KPAP &amp; Fair Wage Advocacy</h3>
                   <p className="text-sm text-[var(--text-muted)] leading-relaxed">
-                    The <strong>Kilimanjaro Porters Assistance Project (KPAP)</strong> works to improve conditions for mountain crew. They monitor porter treatment, verify fair wages and tips are being paid, and certify ethical operators. Snow Africa Adventure is a KPAP partner operator — we ensure every tip you give reaches the intended recipient. When choosing a <Link href="/kilimanjaro-climbing-companies/" className="text-[var(--primary)] hover:underline">climbing company</Link>, ask about their KPAP status.
+                    The <strong>Kilimanjaro Porters Assistance Project (KPAP)</strong> works to improve conditions for mountain crew. They monitor porter treatment, verify fair wages and tips are being paid, and certify ethical operators. Snow Africa Adventure is a KPAP partner operator — we ensure every tip you give reaches the intended recipient. When choosing a <Link href="/best-kilimanjaro-tour-operators/" className="text-[var(--primary)] hover:underline">climbing company</Link>, ask about their KPAP status.
                   </p>
                 </div>
               </div>

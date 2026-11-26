@@ -72,7 +72,7 @@ export function CredentialsBadges({ variant = "full" }: CredentialsBadgesProps) 
           {" · "}
           <Link href="/kilimanjaro-safety/" className="hover:underline">Safety standards</Link>
           {" · "}
-          <Link href="/kilimanjaro-climbing-companies/" className="hover:underline">How to choose an operator</Link>
+          <Link href="/best-kilimanjaro-tour-operators/" className="hover:underline">How to choose an operator</Link>
         </p>
       </div>
     </section>

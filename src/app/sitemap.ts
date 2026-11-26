@@ -17,7 +17,6 @@ const RESERVED_SLUGS = new Set([
   "kilimanjaro-join-group-departures",
   "tailor-made-safari",
   "best-route-to-climb-kilimanjaro",
-  "best-tanzania-tour-operator",
   "best-kilimanjaro-tour-operators",
   "our-guides",
   "mountain-trekking",
@@ -25,7 +24,6 @@ const RESERVED_SLUGS = new Set([
   "best-time-to-climb-kilimanjaro",
   "kilimanjaro-prices",
   "kilimanjaro-climbing-gear",
-  "kilimanjaro-climbing-companies",
   "mount-kilimanjaro-height",
   "mount-kenya",
   "how-hard-is-kilimanjaro",
@@ -203,11 +201,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.7,
     },
     {
-      url: `${baseUrl}/best-tanzania-tour-operator/`,
-      changeFrequency: "monthly",
-      priority: 0.85,
-    },
-    {
       url: `${baseUrl}/best-kilimanjaro-tour-operators/`,
       changeFrequency: "monthly",
       priority: 0.85,
@@ -246,11 +239,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       url: `${baseUrl}/kilimanjaro-climbing-gear/`,
       changeFrequency: "monthly",
       priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/kilimanjaro-climbing-companies/`,
-      changeFrequency: "monthly",
-      priority: 0.7,
     },
     {
       url: `${baseUrl}/mount-kilimanjaro-height/`,

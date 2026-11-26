@@ -774,7 +774,7 @@ export default function KilimanjaroPricesPage() {
                 <p className="text-sm text-[var(--text-muted)] mb-3">
                   International travel agents and booking platforms charge 20–40% commission. Booking directly with a Tanzania-based operator like Snow Africa Adventure eliminates the middleman markup entirely.
                 </p>
-                <Link href="/kilimanjaro-climbing-companies/" className="text-sm font-semibold text-[var(--secondary)] hover:underline inline-flex items-center gap-1">
+                <Link href="/best-kilimanjaro-tour-operators/" className="text-sm font-semibold text-[var(--secondary)] hover:underline inline-flex items-center gap-1">
                   Compare operators <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
               </div>

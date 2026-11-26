@@ -12,7 +12,6 @@ const COLUMNS = [
       // Choosing an operator is the highest commercial-intent step in the
       // journey, and these pages had no inbound links Google could see.
       { href: "/best-kilimanjaro-tour-operators/", label: "Choosing a Tour Operator" },
-      { href: "/kilimanjaro-climbing-companies/", label: "Climbing Companies Compared" },
       { href: "/kilimanjaro-visa-tanzania/", label: "Tanzania Visa" },
       { href: "/kilimanjaro-airport-guide/", label: "Airport & Transfers" },
       { href: "/kilimanjaro-travel-insurance/", label: "Travel Insurance" },
@@ -85,7 +84,7 @@ const ARTICLES = [
   { href: "/kilimanjaro-fitness-test/", label: "Fitness Test" },
   { href: "/kilimanjaro-marangu-route-guide/", label: "Marangu Route Guide" },
   { href: "/kilimanjaro-umbwe-route/", label: "Umbwe Route Guide" },
-  { href: "/kilimanjaro-rongai-route-guide/", label: "Rongai Route Guide" },
+  { href: "/6-day-rongai-route-kilimanjaro-guide/", label: "Rongai Route Guide" },
   { href: "/kilimanjaro-what-to-expect/", label: "What to Expect" },
   { href: "/kilimanjaro-budget-guide/", label: "Budget Guide" },
   { href: "/kilimanjaro-group-vs-private/", label: "Group vs Private" },
@@ -103,7 +102,6 @@ const ARTICLES = [
   { href: "/kilimanjaro-phone-signal/", label: "Phone Signal Guide" },
   { href: "/kilimanjaro-sleeping-tips/", label: "Sleeping Tips" },
   { href: "/kilimanjaro-weight-loss/", label: "Weight Loss Science" },
-  { href: "/kilimanjaro-volunteering/", label: "Charity & Volunteering" },
   { href: "/kilimanjaro-proposals/", label: "Summit Proposals" },
   { href: "/kilimanjaro-mental-preparation/", label: "Mental Preparation" },
   { href: "/kilimanjaro-summit-sunrise/", label: "Summit Sunrise" },

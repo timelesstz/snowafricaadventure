@@ -389,7 +389,7 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/kilimanjaro-rongai-route/",
-        destination: "/kilimanjaro-rongai-route-guide/",
+        destination: "/6-day-rongai-route-kilimanjaro-guide/",
         permanent: true,
       },
       {
@@ -498,6 +498,19 @@ const nextConfig: NextConfig = {
         destination: "/kilimanjaro-prices/",
         permanent: true,
       },
+
+      // Near-duplicates that split the same money queries (GSC, Nov 2026).
+      // Their unique sections were moved into the page that stays by
+      // scripts/merge-duplicate-posts-2026-11.ts.
+      ...Object.entries({
+        "best-tanzania-tour-operator": "best-tour-operator-in-tanzania",
+        "kilimanjaro-climbing-companies": "best-kilimanjaro-tour-operators",
+        "8-day-lemosho-route-kilimanjaro-guide": "kilimanjaro-8-day-itinerary",
+        "kilimanjaro-rongai-route-guide": "6-day-rongai-route-kilimanjaro-guide",
+        "kilimanjaro-climbing-2025": "climbing-mount-kilimanjaro-2026",
+        "kilimanjaro-volunteering": "kilimanjaro-charity-climbs",
+        "how-difficult-is-the-umbwe-route-to-climb-kilimanjaro": "kilimanjaro-umbwe-route",
+      }).map(([from, to]) => ({ source: `/${from}/`, destination: `/${to}/`, permanent: true })),
 
       // Common alternate URLs → canonical routes
       {

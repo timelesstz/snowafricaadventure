@@ -797,7 +797,7 @@ export default function KilimanjaroFoodMealsPage() {
             </p>
             <p className="text-[var(--text-muted)] leading-relaxed">
               We encourage every climber to ask prospective operators specific questions about their food: How many cooks do you bring? What does a typical dinner look like? Do you accommodate dietary requirements? What do your porters eat? The answers — or lack of them — tell you everything you need to know. For more on choosing the right operator, see our guides on{" "}
-              <Link href="/kilimanjaro-climbing-companies/" className="text-[var(--primary)] hover:underline">Kilimanjaro climbing companies</Link>{" "}and{" "}
+              <Link href="/best-kilimanjaro-tour-operators/" className="text-[var(--primary)] hover:underline">Kilimanjaro climbing companies</Link>{" "}and{" "}
               <Link href="/kilimanjaro-prices/" className="text-[var(--primary)] hover:underline">Kilimanjaro prices</Link>.
             </p>
           </div>
