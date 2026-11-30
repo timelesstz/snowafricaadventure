@@ -250,7 +250,7 @@ export default function KilimanjaroGlaciersPage() {
             publishedTime: "2026-06-18",
             modifiedTime: "2026-06-18",
             author: "Hamisi Mnaro",
-            authorRole: "Director Timeless International",
+            authorRole: "CEO, Timeless International",
             authorCredentials: [
               "200+ Kilimanjaro Summits",
               "15+ Years Guiding Experience",
@@ -530,7 +530,7 @@ export default function KilimanjaroGlaciersPage() {
                 <div>
                   <p className="text-acacia-800 text-sm font-semibold mb-1">Our Guides&apos; Perspective</p>
                   <p className="text-acacia-800 text-sm">
-                    Emmanuel has guided over 200 summits and has watched the glaciers recede year by year. &ldquo;When I started guiding in 2010, the ice walls along the crater rim were noticeably taller and the Furtw&auml;ngler Glacier was significantly larger. Every season the change is visible. I tell every climber: take your time at the summit. Look at the ice. Photograph it. Because what you see today will not be here in 15 years.&rdquo;
+                    Our guides have watched the glaciers shrink season by season. The ice walls along the crater rim are visibly lower than they were a decade ago. Our advice to every climber: take your time at the summit, look at the ice and photograph it, because it will not be there forever.
                   </p>
                 </div>
               </div>

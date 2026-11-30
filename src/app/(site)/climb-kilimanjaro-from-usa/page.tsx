@@ -141,14 +141,6 @@ const testimonials = [
       "We were nervous about booking directly with a Tanzanian company instead of a US tour operator, but it was the best decision we made. The communication was excellent, the guides were professional and genuinely caring, and we saved nearly $2,000 compared to the US agency quotes we got. Both of us summited on our first attempt.",
     rating: 5,
   },
-  {
-    name: "Jennifer L.",
-    location: "New York, New York",
-    route: "Lemosho Route, 8 Days",
-    quote:
-      "I climbed Kilimanjaro for my 50th birthday and it was the most meaningful trip of my life. Emmanuel and his team took care of everything — from the airport pickup to the summit champagne. I was worried about altitude sickness as a first-time high-altitude trekker, but the acclimatization schedule was perfect. I felt strong all the way to the top.",
-    rating: 5,
-  },
 ];
 
 const relatedGuides = [
@@ -204,7 +196,7 @@ export default async function ClimbKilimanjaroFromUSAPage() {
             publishedTime: "2026-03-11",
             modifiedTime: "2026-06-18",
             author: "Hamisi Mnaro",
-            authorRole: "Director Timeless International",
+            authorRole: "CEO, Timeless International",
             authorCredentials: [
               "200+ Kilimanjaro Summits",
               "15+ Years Guiding Experience",
@@ -1037,7 +1029,7 @@ export default async function ClimbKilimanjaroFromUSAPage() {
             Adventure and summited Kilimanjaro.
           </p>
 
-          <div className="max-w-5xl mx-auto grid md:grid-cols-3 gap-6">
+          <div className="max-w-4xl mx-auto grid md:grid-cols-2 gap-6">
             {testimonials.map((testimonial) => (
               <div
                 key={testimonial.name}

@@ -388,7 +388,7 @@ export const AUTHOR_PROFILES: Record<string, {
   },
   "Hamisi Mnaro": {
     name: "Hamisi Mnaro",
-    role: "Director Timeless International",
+    role: "CEO, Timeless International",
     bio: "Hamisi leads Snow Africa Adventure with a vision to share Tanzania's natural wonders with the world. A Kilimanjaro native with over 15 years of guiding experience, he has personally led more than 200 summit expeditions and countless safari trips across the Northern and Southern Circuits.",
     credentials: ["200+ Kilimanjaro Summits", "15+ Years Guiding Experience", "TATO Licensed Guide", "Wilderness First Responder"],
   },

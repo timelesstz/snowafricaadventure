@@ -415,7 +415,7 @@ export default async function GroupDeparturesPage() {
           <h2 className="font-heading text-3xl font-bold mb-8">
             What Our Climbers Say
           </h2>
-          <div className="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+          <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
             <div>
               <blockquote className="text-lg italic mb-3">
                 &quot;An incredible experience! The crew was amazing and our guides made sure everyone reached the summit safely. Highly recommend the Lemosho route.&quot;
@@ -430,14 +430,6 @@ export default async function GroupDeparturesPage() {
               </blockquote>
               <p className="text-white/80 text-sm">
                 — Marcus K., Germany (March 2025)
-              </p>
-            </div>
-            <div>
-              <blockquote className="text-lg italic mb-3">
-                &quot;At 58, I wasn&apos;t sure I could do it. Emmanuel and the team believed in me when I didn&apos;t believe in myself. Standing on Uhuru Peak was the proudest moment of my life.&quot;
-              </blockquote>
-              <p className="text-white/80 text-sm">
-                — Linda T., Australia (July 2025)
               </p>
             </div>
           </div>

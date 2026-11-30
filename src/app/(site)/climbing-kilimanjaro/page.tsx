@@ -175,7 +175,7 @@ export default async function ClimbingKilimanjaroPage() {
             publishedTime: "2024-07-15",
             modifiedTime: "2026-06-16",
             author: "Hamisi Mnaro",
-            authorRole: "Director Timeless International",
+            authorRole: "CEO, Timeless International",
             authorCredentials: ["200+ Kilimanjaro Summits", "15+ Years Guiding Experience", "TATO Licensed Guide", "Wilderness First Responder"],
           }),
           generateItemListSchema(routes.map((route, i) => ({

@@ -394,7 +394,7 @@ export default function KilimanjaroDayHikePage() {
             publishedTime: "2026-06-18",
             modifiedTime: "2026-06-18",
             author: "Hamisi Mnaro",
-            authorRole: "Director Timeless International",
+            authorRole: "CEO, Timeless International",
             authorCredentials: [
               "200+ Kilimanjaro Summits",
               "15+ Years Guiding Experience",

@@ -191,14 +191,6 @@ const ukTestimonials = [
   },
   {
     quote:
-      "As a solo female traveler from London, I was a bit nervous about booking directly with a local operator. But Emmanuel and his team were incredibly professional. The communication before the trip was excellent and the safari itself was life-changing.",
-    author: "Charlotte M.",
-    location: "London, UK",
-    trip: "7-Day Northern Circuit Safari",
-    rating: 5,
-  },
-  {
-    quote:
       "We took the kids during October half-term and it was absolutely perfect. The weather was great, the parks were quieter than summer, and the children were mesmerised by the animals. Snow Africa made sure every detail was sorted so we could just enjoy the experience.",
     author: "The Henderson Family",
     location: "Edinburgh, UK",
@@ -1026,7 +1018,7 @@ export default function TanzaniaSafariFromUKPage() {
             to deliver their dream Tanzania safari. Here is what some of them had to say.
           </p>
 
-          <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+          <div className="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
             {ukTestimonials.map((test, i) => (
               <div
                 key={i}

@@ -376,7 +376,7 @@ export default function KilimanjaroClimbingGearPage() {
             image:
               "https://pub-cf9450d27ca744f1825d1e08b392f592.r2.dev/wp-content/uploads/2024/07/kilitrekkers.webp",
             author: "Hamisi Mnaro",
-            authorRole: "Director Timeless International",
+            authorRole: "CEO, Timeless International",
             authorCredentials: [
               "200+ Kilimanjaro Summits",
               "15+ Years Guiding Experience",
