@@ -95,6 +95,14 @@ const nextConfig: NextConfig = {
 
   async redirects() {
     return [
+      // Old sitemap index name still requested by crawlers. The middleware's
+      // DB redirects skip paths with a dot, so this one has to live here.
+      {
+        source: "/sitemap-index.xml",
+        destination: "/sitemap.xml",
+        permanent: true,
+      },
+
       // WordPress admin panel → Next.js admin
       {
         source: "/wp-admin/:path*",
