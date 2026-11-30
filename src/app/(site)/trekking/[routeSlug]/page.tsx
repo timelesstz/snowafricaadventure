@@ -542,7 +542,7 @@ export default async function RoutePage({ params }: PageProps) {
                         className="w-20 h-20 rounded-full mx-auto mb-3 object-cover border-4 border-[var(--surface)]"
                       />
                       <div className="font-heading font-semibold text-[var(--primary)]">
-                        {route.guideName || "Florent Ipanga"}
+                        {route.guideName || "Florent Ipananga"}
                       </div>
                       <div className="text-sm text-[var(--text-muted)]">
                         {route.guideTitle || "Co-Founder & Safari & Trekking Expert"}

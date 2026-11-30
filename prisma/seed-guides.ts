@@ -38,7 +38,7 @@ type GuideSeed = {
 const guides: GuideSeed[] = [
   {
     slug: "florent-ipanga",
-    name: "Florent Ipanga",
+    name: "Florent Ipananga",
     role: "Co-Founder & Safari Expert",
     summits: "150+",
     experience: "12+ years",

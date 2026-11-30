@@ -718,12 +718,12 @@ export default function BestRouteToClimbKilimanjaroPage() {
               </div>
               <div>
                 <h2 className="font-heading text-2xl md:text-3xl font-bold">Our Honest Recommendation</h2>
-                <p className="text-[var(--text-muted)] text-sm">From Emmanuel Moshi, Founder — 200+ personal summits</p>
+                <p className="text-[var(--text-muted)] text-sm">From <Link href="/meet-florent/" className="underline">Florent</Link>, Co-Founder — 150+ Kilimanjaro summits</p>
               </div>
             </div>
             <div className="prose prose-slate max-w-none">
               <p>
-                After 15 years of guiding on Kilimanjaro and more than 200 personal summit expeditions, my recommendation is always the same: <strong>choose the longest route your time and budget allow</strong>.
+                After more than 18 years in Tanzania&apos;s mountains and over 150 Kilimanjaro summits, my recommendation is always the same: <strong>choose the longest route your time and budget allow</strong>.
               </p>
               <p>
                 For most climbers, the <Link href="/trekking/8-days-lemosho-route/">8-day Lemosho Route</Link> is the best choice. It offers the ideal balance of scenery, acclimatization, and value. The first two days through remote western rainforest are magical — you feel like the only people on the mountain.

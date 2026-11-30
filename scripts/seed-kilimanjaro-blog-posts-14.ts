@@ -173,7 +173,7 @@ const post2Content = `
 
 <h2>What Our Photographers Recommend</h2>
 
-<p>"Bring the camera you will actually use. I have seen climbers carry 3kg of gear to the summit and take three photos because they were too exhausted to get the camera out. A phone you use is better than a DSLR you carry." — <strong>Florent Ipanga, Lead Guide</strong></p>
+<p>"Bring the camera you will actually use. I have seen climbers carry 3kg of gear to the summit and take three photos because they were too exhausted to get the camera out. A phone you use is better than a DSLR you carry." — <strong>Florent Ipananga, Co-Founder</strong></p>
 
 <p>For comprehensive photography advice including composition, settings, and best spots, see our <a href="/kilimanjaro-photography-guide/">Kilimanjaro photography guide</a>.</p>
 

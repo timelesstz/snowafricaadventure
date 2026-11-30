@@ -184,7 +184,7 @@ export default async function OurKilimanjaroGuidesPage() {
     url: "/our-kilimanjaro-guides/",
     publishedTime: "2026-06-18",
     modifiedTime: "2026-06-18",
-    author: "Florent Ipanga",
+    author: "Florent Ipananga",
   });
 
   const faqSchema = generateFAQSchema(faqs);

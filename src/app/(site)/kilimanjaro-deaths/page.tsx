@@ -727,7 +727,7 @@ export default function KilimanjaroDeathsPage() {
               What Snow Africa Does Differently
             </h2>
             <p className="text-[var(--text-muted)] max-w-2xl mx-auto">
-              Safety is not a marketing claim for us. It is the foundation of every expedition we run. Our founder, Emmanuel Moshi, has summited Kilimanjaro over 200 times and built our protocols from hard-won mountain experience.
+              Safety is not a marketing claim for us. It is the foundation of every expedition we run. Our co-founder, <Link href="/meet-florent/" className="underline">Florent</Link>, has summited Kilimanjaro more than 150 times and built our protocols from hard-won mountain experience.
             </p>
           </div>
           <div className="max-w-4xl mx-auto grid sm:grid-cols-2 lg:grid-cols-4 gap-6">

@@ -179,7 +179,7 @@ const post2Content = `
 
 <h2>What Our Guides Say</h2>
 
-<p>"I have been part of maybe 15 proposals on Kilimanjaro. The best ones are simple — the person does not try to give a long speech at the summit because the altitude makes it hard. They say a few words from the heart, pull out the ring, and the partner cries. Every single time, they cry. It is the most beautiful thing I see on this mountain." — <strong>Florent Ipanga, Lead Guide, 200+ summits</strong></p>
+<p>"I have been part of maybe 15 proposals on Kilimanjaro. The best ones are simple — the person does not try to give a long speech at the summit because the altitude makes it hard. They say a few words from the heart, pull out the ring, and the partner cries. Every single time, they cry. It is the most beautiful thing I see on this mountain." — <strong>Florent Ipananga, Co-Founder, 150+ summits</strong></p>
 
 <h2>Frequently Asked Questions</h2>
 

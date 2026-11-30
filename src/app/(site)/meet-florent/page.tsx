@@ -36,7 +36,7 @@ export const revalidate = 300;
 const FOUNDER_SLUG = "florent-ipanga";
 
 const FALLBACK = {
-  name: "Florent Ipanga",
+  name: "Florent Ipananga",
   role: "Co-Founder & Safari Expert",
   image: "https://pub-cf9450d27ca744f1825d1e08b392f592.r2.dev/wp-content/uploads/2025/02/ipananga.jpg",
   bio: "Co-Founder of Snow Africa Adventure, a TATO-licensed safari and Kilimanjaro trekking operator based in Arusha, Tanzania.",
@@ -291,7 +291,7 @@ export default async function MeetFlorentPage() {
                 rest of my life. Not just take people to the top, but give them
                 an experience that changes them.&rdquo;
                 <footer className="mt-3 text-sm font-semibold text-slate-500 not-italic">
-                  — Florent Ipanga
+                  — Florent Ipananga
                 </footer>
               </blockquote>
 
@@ -552,7 +552,7 @@ export default async function MeetFlorentPage() {
                 bring energy and joy to the mountain. Our travelers feel that
                 difference from day one.&rdquo;
                 <footer className="mt-3 text-sm font-semibold text-slate-500 not-italic">
-                  — Florent Ipanga
+                  — Florent Ipananga
                 </footer>
               </blockquote>
 
@@ -761,7 +761,7 @@ export default async function MeetFlorentPage() {
                 happen when you slow down, trust your guides, and let Africa
                 reveal itself to you.&rdquo;
                 <footer className="mt-3 text-sm font-semibold text-slate-500 not-italic">
-                  — Florent Ipanga
+                  — Florent Ipananga
                 </footer>
               </blockquote>
 
