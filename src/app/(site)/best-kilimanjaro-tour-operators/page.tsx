@@ -531,6 +531,16 @@ export default function BestKilimanjaroTourOperatorsPage() {
       {/* Quick Answer Box */}
       <section className="py-12">
         <div className="container mx-auto px-4">
+          <p className="max-w-3xl mx-auto mb-6 text-sm text-[var(--text-muted)] leading-relaxed">
+            <strong className="text-[var(--text)]">Disclosure:</strong> Snow Africa Adventure is a
+            Kilimanjaro operator, and this guide is written by our team. We describe how we measure
+            up further down this page, so weigh that part as you would any company talking about
+            itself. Our{" "}
+            <Link href="/editorial-policy/" className="text-[var(--primary)] underline">
+              editorial policy
+            </Link>{" "}
+            explains how we write our guides.
+          </p>
           <div className="max-w-3xl mx-auto bg-acacia-50 border-2 border-acacia-200 rounded-2xl p-8">
             <div className="flex items-start gap-4">
               <div className="w-12 h-12 bg-acacia-100 rounded-full flex items-center justify-center shrink-0">
