@@ -102,6 +102,12 @@ const nextConfig: NextConfig = {
         destination: "/sitemap.xml",
         permanent: true,
       },
+      // Alternative policy URLs that crawlers probe; one page answers each.
+      { source: "/editorial-guidelines", destination: "/editorial-policy/", permanent: true },
+      { source: "/ethics", destination: "/editorial-policy/#ethics", permanent: true },
+      { source: "/ethics-policy", destination: "/editorial-policy/#ethics", permanent: true },
+      { source: "/correction-policy", destination: "/corrections-policy/", permanent: true },
+      { source: "/affiliate-policy", destination: "/affiliate-disclosure/", permanent: true },
 
       // WordPress admin panel → Next.js admin
       {

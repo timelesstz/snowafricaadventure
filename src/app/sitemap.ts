@@ -65,6 +65,9 @@ const RESERVED_SLUGS = new Set([
   "terms-conditions",
   "terms-and-conditions",
   "privacy-policy",
+  "editorial-policy",
+  "corrections-policy",
+  "affiliate-disclosure",
   "thank-you",
   "admin",
   "api",
@@ -432,6 +435,21 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
     {
       url: `${baseUrl}/terms-and-conditions/`,
+      changeFrequency: "yearly",
+      priority: 0.3,
+    },
+    {
+      url: `${baseUrl}/editorial-policy/`,
+      changeFrequency: "yearly",
+      priority: 0.3,
+    },
+    {
+      url: `${baseUrl}/corrections-policy/`,
+      changeFrequency: "yearly",
+      priority: 0.3,
+    },
+    {
+      url: `${baseUrl}/affiliate-disclosure/`,
       changeFrequency: "yearly",
       priority: 0.3,
     },

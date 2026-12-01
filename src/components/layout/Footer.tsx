@@ -364,6 +364,13 @@ export function Footer({
               >
                 Privacy Policy
               </Link>
+              <span className="text-white/15">·</span>
+              <Link
+                href="/editorial-policy/"
+                className="hover:text-white transition-colors"
+              >
+                Editorial Policy
+              </Link>
             </div>
 
             <div className="flex items-center gap-2 text-slate-500">
